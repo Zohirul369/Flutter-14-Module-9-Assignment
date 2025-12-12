@@ -55,7 +55,7 @@ class Fan extends Appliance {
 
   @override
   void turnOff() {
-    print("Fan is now not running");
+    print("Fan is now stopped");
   }
 }
 //Light subclass
@@ -92,6 +92,14 @@ Discounted Price (15% off): \$${masteringFlutter.discountedPrice(15)}
   var dev = developer("Md.Sujon", 40000, "Dart");
   dev.displayInfo();
 
+
+    Appliance fan = Fan();
+    fan.turnOn();
+    fan.turnOff();
+    Appliance light = Light();
+    light.turnOn();
+    light.turnOff();
+    
 
 
 
