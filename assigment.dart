@@ -15,6 +15,16 @@ class employee {
   employee(this.name, this.salary);
 }
 
+class manager extends employee{
+    String department;
+    manager(String name, int salary, this.department) : super(name, salary);
+}
+
+class developer extends employee{
+    String programmingLanguage;
+    developer(String name, int salary, this.programmingLanguage) : super(name, salary);
+}
+
 void main() {
   book flutterInAction = book("Flutter in Action:", "Eric Windmill ", 300);
   print("""
