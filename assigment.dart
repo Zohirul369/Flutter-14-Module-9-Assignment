@@ -13,14 +13,18 @@ class employee {
   String name;
   int salary;
   employee(this.name, this.salary);
+    void displayInfo() {
+        print("Employee Name: $name, Salary: $salary");
+    }
 }
 
 class manager extends employee {
   String department;
   manager(String name, int salary, this.department) : super(name, salary);
-
+    @override
   void displayInfo() {
-    print("Manager Name: $name, Salary: $salary, Department: $department");
+    super.displayInfo();
+    print("Department: $department");
   }
 }
 
@@ -28,10 +32,10 @@ class developer extends employee {
   String programmingLanguage;
   developer(String name, int salary, this.programmingLanguage)
     : super(name, salary);
+    @override
   void displayInfo() {
-    print(
-      "Developer Name: $name, Salary: $salary, Programming Language: $programmingLanguage",
-    );
+    super.displayInfo();
+    print("Programming Language: $programmingLanguage");
   }
 }
 
