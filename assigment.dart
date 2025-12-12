@@ -1,3 +1,4 @@
+//Book Class
 class book {
   String title;
   String author;
@@ -9,6 +10,7 @@ class book {
   }
 }
 
+//Employee Class with Inheritance
 class employee {
   String name;
   int salary;
@@ -17,7 +19,7 @@ class employee {
         print("Employee Name: $name, Salary: $salary");
     }
 }
-
+//Manager Subclass
 class manager extends employee {
   String department;
   manager(String name, int salary, this.department) : super(name, salary);
@@ -27,7 +29,7 @@ class manager extends employee {
     print("Department: $department");
   }
 }
-
+//Developer Subclass
 class developer extends employee {
   String programmingLanguage;
   developer(String name, int salary, this.programmingLanguage)
@@ -37,6 +39,35 @@ class developer extends employee {
     super.displayInfo();
     print("Programming Language: $programmingLanguage");
   }
+}
+//abstract class Appliance
+
+abstract class Appliance {
+  void turnOn();
+  void turnOff();
+}
+//Fan subclass
+class Fan extends Appliance {
+  @override
+  void turnOn() {
+    print("Fan is now running");
+  }
+
+  @override
+  void turnOff() {
+    print("Fan is now not running");
+  }
+}
+//Light subclass
+class Light extends Appliance{
+    @override
+    void turnOn(){
+        print("Light is switched on");
+    }
+    @override
+    void turnOff(){
+        print("Light is switched off");
+    }
 }
 
 void main() {
@@ -60,4 +91,9 @@ Discounted Price (15% off): \$${masteringFlutter.discountedPrice(15)}
   mgr.displayInfo();
   var dev = developer("Md.Sujon", 40000, "Dart");
   dev.displayInfo();
+
+
+
+
+
 }
