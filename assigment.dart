@@ -16,7 +16,7 @@ class employee {
   int salary;
   employee(this.name, this.salary);
     void displayInfo() {
-        print("Employee Name: $name, Salary: $salary");
+        print("Employee Name: $name,\nSalary: $salary");
     }
 }
 //Manager Subclass
@@ -37,7 +37,7 @@ class developer extends employee {
     @override
   void displayInfo() {
     super.displayInfo();
-    print("Programming Language: $programmingLanguage");
+    print("Programming Language: $programmingLanguage \n");
   }
 }
 //abstract class Appliance
@@ -91,7 +91,6 @@ Discounted Price (15% off): \$${masteringFlutter.discountedPrice(15)}
   mgr.displayInfo();
   var dev = developer("Md.Sujon", 40000, "Dart");
   dev.displayInfo();
-
 
     Appliance fan = Fan();
     fan.turnOn();
