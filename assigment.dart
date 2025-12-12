@@ -1,10 +1,10 @@
 class book{
     String title;
     String author;
-    int prine;
-    book(this.title, this.author, this.prine);
+    int price;
+    book(this.title, this.author, this.price);
 
     int discountedPrice(double discountPercent) {
-        return prine - (prine * discountPercent ~/ 100);
+        return price - (price * discountPercent ~/ 100);
     }
 }
