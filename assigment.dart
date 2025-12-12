@@ -9,6 +9,12 @@ class book {
   }
 }
 
+class employee {
+  String name;
+  int salary;
+  employee(this.name, this.salary);
+}
+
 void main() {
   book flutterInAction = book("Flutter in Action:", "Eric Windmill ", 300);
   print("""
