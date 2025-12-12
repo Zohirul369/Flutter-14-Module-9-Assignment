@@ -54,6 +54,6 @@ Discounted Price (15% off): \$${masteringFlutter.discountedPrice(15)}
 
   var mgr = manager("Mb.Zohirul Islam", 100000, "IT");
   mgr.displayInfo();
-  var dev = developer("Md.Sujon", 50000, "Dart");
+  var dev = developer("Md.Sujon", 40000, "Dart");
   dev.displayInfo();
 }
